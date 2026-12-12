@@ -1,0 +1,3 @@
+transformasi,match,inlier,rasio_inlier,galat_reproyeksi_px,mae_overlap
+rotasi,135,124,0.9185185185185185,1.1539291,10.629377410544736
+perspektif,196,189,0.9642857142857143,0.8051985,7.177260199652777

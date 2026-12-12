@@ -1,0 +1,6 @@
+{
+  "transfer": "Transfer learning selesai; 5 blok akhir torchvision dibuka, berbeda dari 30 layer Keras.",
+  "device": "cuda",
+  "epochs": 15,
+  "parameter_cnn": 103395
+}

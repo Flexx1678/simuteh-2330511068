@@ -1,0 +1,5 @@
+model,fitur,f1_cv,f1_validasi,akurasi_validasi,parameter
+KNN,6 fitur,0.9276811594202897,0.9169719169719169,0.9166666666666666,{'kneighborsclassifier__n_neighbors': 5}
+SVM,6 fitur,0.9499029762508023,0.9497171590194845,0.95,"{'svc__C': 10, 'svc__gamma': 'scale'}"
+KNN,54 fitur,0.7235225933486803,0.6024276024276024,0.6,{'kneighborsclassifier__n_neighbors': 7}
+SVM,54 fitur,0.886839046085423,0.7692307692307692,0.7666666666666667,"{'svc__C': 10, 'svc__gamma': 0.01}"

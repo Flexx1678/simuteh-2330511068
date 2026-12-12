@@ -1,0 +1,6 @@
+nama_file,kelas,kondisi_cahaya,id_daun,prediksi,benar
+teh_024.png,sehat,kontras_rendah,t2_teh_024,ringan,False
+teh_138.png,ringan,terang,t2_teh_138,sehat,False
+teh_151.png,ringan,normal,t2_teh_151,sehat,False
+teh_162.png,ringan,gelap,t2_teh_162,sehat,False
+teh_239.png,berat,kontras_rendah,t2_teh_239,sehat,False

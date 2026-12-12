@@ -1,0 +1,10 @@
+{
+  "model": "SVM",
+  "fitur": "6 fitur",
+  "akurasi_uji": 0.9166666666666666,
+  "f1_makro_uji": 0.9176055822322652,
+  "parameter": {
+    "svc__C": 10,
+    "svc__gamma": "scale"
+  }
+}

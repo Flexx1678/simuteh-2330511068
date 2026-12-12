@@ -1,0 +1,55 @@
+,fisher,dipakai,alasan
+rerata_luas_bercak,5.195597841275041,True,6 fitur sesuai bahan P11; diuji di P11
+jumlah_bercak,4.539060710194732,True,6 fitur sesuai bahan P11; diuji di P11
+persen_bercak,3.4465228718743752,True,6 fitur sesuai bahan P11; diuji di P11
+persen_kuning,3.4164045695370513,True,6 fitur sesuai bahan P11; diuji di P11
+hue_1,2.829867807869065,False,kandidat pembanding
+hue_2,2.3992109184072756,False,kandidat pembanding
+simpang_R,2.3443645880534865,True,6 fitur sesuai bahan P11; diuji di P11
+glcm_contrast,1.364391012457904,False,kandidat pembanding
+simpang_H,0.6558330261989526,True,6 fitur sesuai bahan P11; diuji di P11
+simpang_V,0.4322549332377953,False,kandidat pembanding
+simpang_B,0.2917894725800467,False,kandidat pembanding
+hu_3,0.25032349617182315,False,kandidat pembanding
+hu_4,0.22864963784773662,False,kandidat pembanding
+glcm_homogeneity,0.22711375214566018,False,kandidat pembanding
+simpang_G,0.22235327886890768,False,kandidat pembanding
+simpang_S,0.16729912303499522,False,kandidat pembanding
+hue_0,0.16034720173116354,False,kandidat pembanding
+hog_simpang,0.14694928016207073,False,kandidat pembanding
+soliditas,0.14213160587338047,False,kandidat pembanding
+keliling,0.09927603045028552,False,kandidat pembanding
+glcm_energy,0.08726995059385728,False,kandidat pembanding
+hog_rerata,0.08547449092808791,False,kandidat pembanding
+lbp_0,0.08514963760658702,False,kandidat pembanding
+luas,0.061195124802010045,False,kandidat pembanding
+lbp_1,0.05404937905184146,False,kandidat pembanding
+hue_6,0.036956665834486424,False,kandidat pembanding
+hue_3,0.03309903929521269,False,kandidat pembanding
+kebulatan,0.02929438666488587,False,kandidat pembanding
+lbp_3,0.02864382379922574,False,kandidat pembanding
+hue_12,0.023278408973274416,False,kandidat pembanding
+hue_13,0.02127366662549967,False,kandidat pembanding
+hue_10,0.01836366420228181,False,kandidat pembanding
+hu_6,0.018319593354322913,False,kandidat pembanding
+hue_11,0.015910228713105004,False,kandidat pembanding
+hue_9,0.013822993575785097,False,kandidat pembanding
+hu_2,0.013471575597802878,False,kandidat pembanding
+rerata_H,0.011962578339553493,False,kandidat pembanding
+hue_15,0.01087680998735523,False,kandidat pembanding
+hue_4,0.010291156911789685,False,kandidat pembanding
+hue_8,0.009797353404491987,False,kandidat pembanding
+hue_14,0.009587985295167438,False,kandidat pembanding
+hue_7,0.00948259628767635,False,kandidat pembanding
+rasio_aspek,0.00870715651210815,False,kandidat pembanding
+lbp_4,0.007063996821132448,False,kandidat pembanding
+hue_5,0.006787161263366918,False,kandidat pembanding
+hu_1,0.005948062830603685,False,kandidat pembanding
+lbp_2,0.0038796361397536367,False,kandidat pembanding
+hu_7,0.0026223830593017465,False,kandidat pembanding
+hu_5,0.002344943091202097,False,kandidat pembanding
+rerata_G,0.0014448197624043612,False,kandidat pembanding
+rerata_V,0.0007380028319882122,False,kandidat pembanding
+rerata_R,0.0003930022724404761,False,kandidat pembanding
+rerata_B,2.9463432450973647e-05,False,kandidat pembanding
+rerata_S,2.6386009794500156e-05,False,kandidat pembanding
